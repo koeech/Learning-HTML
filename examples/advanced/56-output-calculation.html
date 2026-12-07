@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Output Calculation</title>
+</head>
+<body>
+  <main>
+    <p>This example demonstrates the <code>output</code> element in a complete HTML document. The inline <code>oninput</code> handler is JavaScript and updates the result; HTML alone does not perform the calculation.</p>
+    <form oninput="total.value = Number(quantity.value) * 12"><label for="quantity">Tickets</label><input id="quantity" name="quantity" type="number" min="1" value="1"><label for="total">Estimated total</label><output id="total" name="total">12</output></form>
+  </main>
+</body>
+</html>

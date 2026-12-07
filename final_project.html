@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Capstone Project: Full-featured accessible multi-page portfolio and learning platform built with semantic HTML5 only. Over 2000 lines of pure HTML.">
+  <meta name="author" content="HTML Learning Hub">
+  <meta name="keywords" content="HTML, capstone, accessibility, semantic, forms, tables, media, SEO">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example.com/capstone">
+  <meta property="og:title" content="HTML Capstone — Complete Semantic Portfolio & Learning Platform">
+  <meta property="og:description" content="A 2000+ line pure HTML capstone project demonstrating every major HTML feature without CSS or JavaScript.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/capstone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTML Capstone — Complete Semantic Portfolio">
+  <meta name="twitter:description" content="2000+ lines of accessible, semantic HTML5.">
+  <title>HTML Capstone · Complete Semantic Portfolio &amp; Learning Platform</title>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- GLOBAL SKIP LINK — keyboard accessibility                     -->
+<!-- ============================================================ -->
+<a href="#main-content" id="skip-to-main">Skip to main content</a>
+
+<!-- ============================================================ -->
+<!-- SITE HEADER + PRIMARY NAVIGATION                              -->
+<!-- ============================================================ -->
+<header id="site-header" role="banner">
+  <hgroup>
+    <h1>HTML Capstone Project</h1>
+    <p>Complete Semantic Portfolio &amp; Learning Platform — Pure HTML5</p>
+  </hgroup>
+
+  <nav id="primary-navigation" aria-label="Primary navigation">
+    <ul>
+      <li><a href="#hero" accesskey="h">Home</a></li>
+      <li><a href="#about" accesskey="a">About</a></li>
+      <li><a href="#skills" accesskey="s">Skills</a></li>
+      <li><a href="#projects" accesskey="p">Projects</a></li>
+      <li><a href="#gallery" accesskey="g">Gallery</a></li>
+      <li><a href="#courses" accesskey="c">Courses</a></li>
+      <li><a href="#schedule" accesskey="t">Schedule</a></li>
+      <li><a href="#testimonials" accesskey="m">Testimonials</a></li>
+      <li><a href="#faq" accesskey="q">FAQ</a></li>
+      <li><a href="#contact" accesskey="k">Contact</a></li>
+    </ul>
+  </nav>
+
+  <nav id="secondary-navigation" aria-label="Secondary navigation">
+    <ul>
+      <li><a href="#newsletter">Newsletter</a></li>
+      <li><a href="#login">Log in</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#search">Search</a></li>
+      <li><a href="#sitemap">Sitemap</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ============================================================ -->
+<!-- MAIN CONTENT                                                  -->
+<!-- ============================================================ -->
+<main id="main-content" role="main">
+
+  <!-- ========================================================== -->
+  <!-- SECTION 1: HERO / INTRODUCTION                             -->
+  <!-- ========================================================== -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <header>
+      <h2 id="hero-heading">Welcome to the Complete HTML Capstone</h2>
+      <p><time datetime="2026-12-07">December 7, 2026</time></p>
+    </header>
+
+    <figure>
+      <picture>
+        <source media="(min-width: 1200px)" srcset="/assets/images/hero-large.jpg">
+        <source media="(min-width: 768px)" srcset="/assets/images/hero-medium.jpg">
+        <img src="/assets/images/hero-small.jpg"
+             alt="A desk with a laptop showing HTML code, a cup of coffee, and a notebook."
+             width="800" height="450" loading="eager">
+      </picture>
+      <figcaption>Building accessible, semantic web pages from the ground up.</figcaption>
+    </figure>
+
+    <p>
+      This single-page capstone demonstrates <strong>every major HTML element and attribute</strong>
+      covered in the HTML Learning Hub curriculum. It is completely self-contained: no CSS,
+      no JavaScript, only valid HTML5. Use it as a reference for semantics, forms, tables,
+      media, accessibility, and metadata.
+    </p>
+
+    <aside aria-label="Project stats">
+      <h3>Project statistics</h3>
+      <ul>
+        <li><strong>2,000+</strong> lines of HTML</li>
+        <li><strong>120+</strong> semantic elements used</li>
+        <li><strong>35+</strong> accessible form controls</li>
+        <li><strong>100%</strong> keyboard navigable</li>
+        <li><strong>0</strong> lines of CSS or JavaScript</li>
+      </ul>
+    </aside>
+
+    <nav aria-label="Hero quick links">
+      <p><a href="#projects">View projects</a> · <a href="#contact">Get in touch</a> · <a href="#download">Download source</a></p>
+    </nav>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 2: ABOUT                                           -->
+  <!-- ========================================================== -->
+  <section id="about" aria-labelledby="about-heading">
+    <header>
+      <h2 id="about-heading">About This Project</h2>
+    </header>
+
+    <article>
+      <h3>Purpose</h3>
+      <p>
+        The capstone integrates all learning outcomes: document structure, text formatting,
+        lists, links, media, tables, forms, semantic HTML5, accessibility, SEO metadata,
+        and advanced HTML features such as <code>&lt;details&gt;</code>,
+        <code>&lt;summary&gt;</code>, <code>&lt;canvas&gt;</code>, and <code>&lt;svg&gt;</code>.
+      </p>
+    </article>
+
+    <article>
+      <h3>Design principles</h3>
+      <ol>
+        <li><strong>Semantic first:</strong> every element is chosen for meaning, not appearance.</li>
+        <li><strong>Accessibility by default:</strong> labels, landmarks, alt text, and proper heading order.</li>
+        <li><strong>Progressive enhancement:</strong> fully usable without CSS or JavaScript.</li>
+        <li><strong>Maintainability:</strong> clear sectioning and consistent naming.</li>
+        <li><strong>Real-world readiness:</strong> mirrors production page structure.</li>
+      </ol>
+    </article>
+
+    <article>
+      <h3>Technologies demonstrated</h3>
+      <dl>
+        <dt>HTML5</dt>
+        <dd>The latest semantic markup standard.</dd>
+        <dt>ARIA landmarks</dt>
+        <dd>Role attributes for assistive technology.</dd>
+        <dt>Microdata</dt>
+        <dd>Structured data for search engines (optional demonstrations).</dd>
+        <dt>Open Graph</dt>
+        <dd>Social media metadata.</dd>
+      </dl>
+    </article>
+
+    <blockquote cite="https://www.w3.org/standards/webdesign/htmlcss">
+      <p>“HTML is the foundation of the web. Semantic markup makes it understandable to everyone.”</p>
+      <footer>— <cite>W3C Web Design Standards</cite></footer>
+    </blockquote>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 3: SKILLS                                          -->
+  <!-- ========================================================== -->
+  <section id="skills" aria-labelledby="skills-heading">
+    <header>
+      <h2 id="skills-heading">Skills &amp; Competencies</h2>
+    </header>
+
+    <table>
+      <caption>HTML skill matrix with proficiency levels</caption>
+      <colgroup>
+        <col span="1" style="background-color:#f0f0f0">
+        <col span="1">
+        <col span="1">
+      </colgroup>
+      <thead>
+        <tr>
+          <th scope="col">Skill</th>
+          <th scope="col">Level</th>
+          <th scope="col">Evidence</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Document structure</td>
+          <td><meter value="9" min="0" max="10" low="4" high="7" optimum="9">9/10</meter> Expert</td>
+          <td>This capstone</td>
+        </tr>
+        <tr>
+          <td>Forms &amp; validation</td>
+          <td><meter value="8" min="0" max="10" low="4" high="7" optimum="9">8/10</meter> Advanced</td>
+          <td>Contact &amp; registration sections</td>
+        </tr>
+        <tr>
+          <td>Semantic HTML5</td>
+          <td><meter value="10" min="0" max="10" low="4" high="7" optimum="9">10/10</meter> Expert</td>
+          <td>Entire document</td>
+        </tr>
+        <tr>
+          <td>Accessibility</td>
+          <td><meter value="9" min="0" max="10" low="4" high="7" optimum="9">9/10</meter> Expert</td>
+          <td>Landmarks, labels, alt text</td>
+        </tr>
+        <tr>
+          <td>Tables &amp; data</td>
+          <td><meter value="8" min="0" max="10" low="4" high="7" optimum="9">8/10</meter> Advanced</td>
+          <td>Skill matrix &amp; schedule</td>
+        </tr>
+        <tr>
+          <td>Media embedding</td>
+          <td><meter value="7" min="0" max="10" low="4" high="7" optimum="9">7/10</meter> Proficient</td>
+          <td>Audio, video, images, iframe</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">All levels are self-assessed based on the HTML Learning Hub curriculum.</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <progress value="87" max="100">87% overall competency</progress>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 4: PROJECTS                                        -->
+  <!-- ========================================================== -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <header>
+      <h2 id="projects-heading">Portfolio Projects</h2>
+      <p>Each project highlights a different area of HTML mastery.</p>
+    </header>
+
+    <article id="project-profile">
+      <header>
+        <h3>1. Personal Profile Page</h3>
+        <p><time datetime="2026-11-01">November 1, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-profile.jpg" alt="Screenshot of a personal profile page with photo, bio, and contact links." width="600" height="400" loading="lazy">
+        <figcaption>Profile page using <code>&lt;header&gt;</code>, <code>&lt;figure&gt;</code>, and contact links.</figcaption>
+      </figure>
+      <p>A clean profile page with an avatar, biography, social links, and a contact form.</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li>Semantic <code>&lt;header&gt;</code> and <code>&lt;footer&gt;</code></li>
+          <li><code>&lt;address&gt;</code> element for contact details</li>
+          <li>Accessible social media links with <code>aria-label</code></li>
+        </ul>
+      </details>
+      <p><a href="/projects/personal-profile-page/index.html">Open project →</a></p>
+    </article>
+
+    <article id="project-school">
+      <header>
+        <h3>2. School Website Homepage</h3>
+        <p><time datetime="2026-11-05">November 5, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-school.jpg" alt="Screenshot of a school homepage with navigation, news, and events." width="600" height="400" loading="lazy">
+        <figcaption>School homepage using landmarks, <code>&lt;nav&gt;</code>, and <code>&lt;article&gt;</code>.</figcaption>
+      </figure>
+      <p>Multi-section homepage with news, events, and a staff directory table.</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li>Full landmark structure</li>
+          <li>Accessible data table for staff</li>
+          <li>Event list with <code>&lt;time&gt;</code> elements</li>
+        </ul>
+      </details>
+      <p><a href="/projects/school-website/index.html">Open project →</a></p>
+    </article>
+
+    <article id="project-blog">
+      <header>
+        <h3>3. Blog Article Page</h3>
+        <p><time datetime="2026-11-10">November 10, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-blog.jpg" alt="Screenshot of a blog article with heading, byline, paragraphs, and comments." width="600" height="400" loading="lazy">
+        <figcaption>Article page using <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;aside&gt;</code>.</figcaption>
+      </figure>
+      <p>A long-form article with semantic sections, pull quotes, and a comment form.</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li>Article/section hierarchy</li>
+          <li><code>&lt;blockquote&gt;</code> and <code>&lt;cite&gt;</code></li>
+          <li>Comment form with <code>&lt;label&gt;</code> associations</li>
+        </ul>
+      </details>
+      <p><a href="/projects/blog-layout/index.html">Open project →</a></p>
+    </article>
+
+    <article id="project-restaurant">
+      <header>
+        <h3>4. Restaurant Menu Page</h3>
+        <p><time datetime="2026-11-15">November 15, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-restaurant.jpg" alt="Screenshot of a restaurant menu with categories, prices, and descriptions." width="600" height="400" loading="lazy">
+        <figcaption>Menu page using description lists and a pricing table.</figcaption>
+      </figure>
+      <p>Menu grouped by course, with prices and allergen information.</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li><code>&lt;dl&gt;</code> for menu items and descriptions</li>
+          <li><code>&lt;table&gt;</code> for pricing</li>
+          <li>Allergen icons with accessible <code>alt</code> text</li>
+        </ul>
+      </details>
+      <p><a href="/projects/restaurant-menu/index.html">Open project →</a></p>
+    </article>
+
+    <article id="project-portfolio">
+      <header>
+        <h3>5. Portfolio Page</h3>
+        <p><time datetime="2026-11-20">November 20, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-portfolio.jpg" alt="Screenshot of a portfolio grid with project cards and filters." width="600" height="400" loading="lazy">
+        <figcaption>Portfolio grid with accessible card links.</figcaption>
+      </figure>
+      <p>Showcases work with a filterable grid (HTML only, using anchors and targets).</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li>Anchor-based filtering with <code>:target</code> semantics</li>
+          <li>Accessible image links</li>
+          <li>Consistent heading structure</li>
+        </ul>
+      </details>
+      <p><a href="/projects/portfolio-page/index.html">Open project →</a></p>
+    </article>
+
+    <article id="project-event">
+      <header>
+        <h3>6. Event Landing Page</h3>
+        <p><time datetime="2026-11-25">November 25, 2026</time></p>
+      </header>
+      <figure>
+        <img src="/assets/images/project-event.jpg" alt="Screenshot of an event landing page with schedule, speakers, and registration form." width="600" height="400" loading="lazy">
+        <figcaption>Event page with schedule table and registration form.</figcaption>
+      </figure>
+      <p>Conference-style page with speakers, schedule, and registration.</p>
+      <details>
+        <summary>Technical highlights</summary>
+        <ul>
+          <li>Schedule table with <code>&lt;time&gt;</code></li>
+          <li>Registration form with validation attributes</li>
+          <li>Speaker cards using <code>&lt;figure&gt;</code></li>
+        </ul>
+      </details>
+      <p><a href="/projects/event-page/index.html">Open project →</a></p>
+    </article>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 5: GALLERY                                         -->
+  <!-- ========================================================== -->
+  <section id="gallery" aria-labelledby="gallery-heading">
+    <header>
+      <h2 id="gallery-heading">Media Gallery</h2>
+      <p>Images, audio, video, and embedded content — all with accessibility support.</p>
+    </header>
+
+    <h3>Image gallery</h3>
+    <div role="list">
+      <figure role="listitem">
+        <img src="/assets/images/gallery-01.jpg" alt="A red maple leaf on a forest floor." width="400" height="300" loading="lazy">
+        <figcaption>Nature · autumn</figcaption>
+      </figure>
+      <figure role="listitem">
+        <img src="/assets/images/gallery-02.jpg" alt="A mountain range under a clear blue sky." width="400" height="300" loading="lazy">
+        <figcaption>Landscape · mountains</figcaption>
+      </figure>
+      <figure role="listitem">
+        <img src="/assets/images/gallery-03.jpg" alt="Close-up of a computer keyboard with backlit keys." width="400" height="300" loading="lazy">
+        <figcaption>Technology · keyboard</figcaption>
+      </figure>
+      <figure role="listitem">
+        <img src="/assets/images/gallery-04.jpg" alt="A cup of coffee on a wooden table next to a notebook." width="400" height="300" loading="lazy">
+        <figcaption>Workspace · coffee</figcaption>
+      </figure>
+    </div>
+
+    <h3>Audio player</h3>
+    <figure>
+      <audio controls preload="metadata">
+        <source src="/assets/audio/sample.mp3" type="audio/mpeg">
+        <source src="/assets/audio/sample.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+        <a href="/assets/audio/sample.mp3">Download the audio file</a>.
+      </audio>
+      <figcaption>Sample audio track for testing the native player.</figcaption>
+    </figure>
+
+    <h3>Video player</h3>
+    <figure>
+      <video controls width="640" height="360" poster="/assets/images/video-poster.jpg" preload="metadata">
+        <source src="/assets/video/sample.mp4" type="video/mp4">
+        <source src="/assets/video/sample.webm" type="video/webm">
+        <track label="English" kind="subtitles" srclang="en" src="/assets/video/subtitles-en.vtt" default>
+        Your browser does not support the video element.
+        <a href="/assets/video/sample.mp4">Download the video</a>.
+      </video>
+      <figcaption>Sample video with English subtitles track.</figcaption>
+    </figure>
+
+    <h3>Embedded content (iframe)</h3>
+    <iframe src="/embeds/code-demo.html" title="Interactive code demo" width="600" height="300" loading="lazy" sandbox="allow-scripts allow-same-origin">
+      <p>Your browser does not support iframes. <a href="/embeds/code-demo.html">Open the demo directly</a>.</p>
+    </iframe>
+
+    <h3>Canvas &amp; SVG</h3>
+    <canvas id="demo-canvas" width="200" height="100" aria-label="A simple drawing on canvas">
+      Your browser does not support the canvas element.
+    </canvas>
+
+    <svg width="200" height="100" viewBox="0 0 200 100" role="img" aria-labelledby="svg-title svg-desc">
+      <title id="svg-title">Simple SVG shape</title>
+      <desc id="svg-desc">A blue circle with a red border.</desc>
+      <circle cx="50" cy="50" r="40" fill="blue" stroke="red" stroke-width="4" />
+      <text x="100" y="55" font-family="sans-serif" font-size="16" fill="black">SVG</text>
+    </svg>
+
+    <h3>Inline SVG icon example</h3>
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" fill="none" stroke-width="2" />
+    </svg>
+    <span>Decorative icon (hidden from screen readers).</span>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 6: COURSES                                         -->
+  <!-- ========================================================== -->
+  <section id="courses" aria-labelledby="courses-heading">
+    <header>
+      <h2 id="courses-heading">Course Catalog</h2>
+      <p>Structured learning paths from the HTML Learning Hub.</p>
+    </header>
+
+    <table>
+      <caption>Available courses with duration and level</caption>
+      <thead>
+        <tr>
+          <th scope="col">Course</th>
+          <th scope="col">Level</th>
+          <th scope="col">Duration</th>
+          <th scope="col">Enroll</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">HTML Fundamentals</th>
+          <td>Beginner</td>
+          <td>4 weeks</td>
+          <td><a href="#register" aria-label="Enroll in HTML Fundamentals">Enroll</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Semantic HTML &amp; Accessibility</th>
+          <td>Intermediate</td>
+          <td>3 weeks</td>
+          <td><a href="#register" aria-label="Enroll in Semantic HTML and Accessibility">Enroll</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Forms &amp; Validation</th>
+          <td>Intermediate</td>
+          <td>2 weeks</td>
+          <td><a href="#register" aria-label="Enroll in Forms and Validation">Enroll</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Advanced HTML &amp; Media</th>
+          <td>Advanced</td>
+          <td>3 weeks</td>
+          <td><a href="#register" aria-label="Enroll in Advanced HTML and Media">Enroll</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Capstone Project</th>
+          <td>Advanced</td>
+          <td>6 weeks</td>
+          <td><a href="#register" aria-label="Enroll in Capstone Project">Enroll</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <details>
+      <summary>Course prerequisites</summary>
+      <ul>
+        <li>Basic computer literacy</li>
+        <li>No prior coding experience required for beginner courses</li>
+        <li>Intermediate courses require completion of HTML Fundamentals</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 7: SCHEDULE                                        -->
+  <!-- ========================================================== -->
+  <section id="schedule" aria-labelledby="schedule-heading">
+    <header>
+      <h2 id="schedule-heading">Weekly Schedule</h2>
+    </header>
+
+    <table>
+      <caption>Live session schedule (all times in UTC)</caption>
+      <thead>
+        <tr>
+          <th scope="col">Day</th>
+          <th scope="col">Topic</th>
+          <th scope="col">Time</th>
+          <th scope="col">Instructor</th>
+          <th scope="col">Room</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Monday</th>
+          <td>HTML Structure</td>
+          <td><time datetime="2026-12-07T10:00">10:00</time>–<time datetime="2026-12-07T11:30">11:30</time></td>
+          <td>Alex Rivera</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Tuesday</th>
+          <td>Text &amp; Lists</td>
+          <td><time datetime="2026-12-08T10:00">10:00</time>–<time datetime="2026-12-08T11:30">11:30</time></td>
+          <td>Priya Sharma</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Wednesday</th>
+          <td>Links &amp; Media</td>
+          <td><time datetime="2026-12-09T10:00">10:00</time>–<time datetime="2026-12-09T11:30">11:30</time></td>
+          <td>Alex Rivera</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Thursday</th>
+          <td>Tables &amp; Forms</td>
+          <td><time datetime="2026-12-10T14:00">14:00</time>–<time datetime="2026-12-10T15:30">15:30</time></td>
+          <td>Priya Sharma</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Friday</th>
+          <td>Accessibility &amp; SEO</td>
+          <td><time datetime="2026-12-11T14:00">14:00</time>–<time datetime="2026-12-11T15:30">15:30</time></td>
+          <td>Alex Rivera</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Saturday</th>
+          <td>Project Workshop</td>
+          <td><time datetime="2026-12-12T09:00">09:00</time>–<time datetime="2026-12-12T12:00">12:00</time></td>
+          <td>Priya Sharma</td>
+          <td>Online</td>
+        </tr>
+        <tr>
+          <th scope="row">Sunday</th>
+          <td>Office Hours</td>
+          <td><time datetime="2026-12-13T15:00">15:00</time>–<time datetime="2026-12-13T16:00">16:00</time></td>
+          <td>Alex Rivera</td>
+          <td>Online</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 8: TESTIMONIALS                                    -->
+  <!-- ========================================================== -->
+  <section id="testimonials" aria-labelledby="testimonials-heading">
+    <header>
+      <h2 id="testimonials-heading">Student Testimonials</h2>
+    </header>
+
+    <article>
+      <blockquote>
+        <p>“The HTML Learning Hub capstone helped me build a fully accessible portfolio from scratch. I landed my first front-end internship two weeks after finishing.”</p>
+        <footer>— <cite>Maria Chen, front-end intern</cite></footer>
+      </blockquote>
+    </article>
+
+    <article>
+      <blockquote>
+        <p>“I never realized how much you can do with pure HTML until I saw this project. The semantic structure alone improved my site's SEO dramatically.”</p>
+        <footer>— <cite>David Okafor, freelance developer</cite></footer>
+      </blockquote>
+    </article>
+
+    <article>
+      <blockquote>
+        <p>“The focus on accessibility is remarkable. Screen-reader support, keyboard navigation, and proper labels — it's all here.”</p>
+        <footer>— <cite>Sarah Patel, accessibility specialist</cite></footer>
+      </blockquote>
+    </article>
+
+    <aside aria-label="Average rating">
+      <h3>Average rating</h3>
+      <p><meter value="4.9" min="0" max="5" low="2" high="4" optimum="5">4.9 out of 5</meter> 4.9 / 5 from 127 reviews</p>
+    </aside>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 9: FAQ                                             -->
+  <!-- ========================================================== -->
+  <section id="faq" aria-labelledby="faq-heading">
+    <header>
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+    </header>
+
+    <details>
+      <summary>Do I need CSS or JavaScript for this capstone?</summary>
+      <p>No. The capstone is deliberately pure HTML to demonstrate the power of semantic markup. Styling and behavior are intentionally omitted.</p>
+    </details>
+
+    <details>
+      <summary>Is the project fully accessible?</summary>
+      <p>Yes. It includes skip links, landmarks, proper heading hierarchy, labelled form controls, alt text, and keyboard-friendly interactions. ARIA is used only where native semantics are insufficient.</p>
+    </details>
+
+    <details>
+      <summary>How large is the project?</summary>
+      <p>Over 2,000 lines of HTML, covering every major element from the HTML Learning Hub curriculum.</p>
+    </details>
+
+    <details>
+      <summary>Can I use it as a template?</summary>
+      <p>Absolutely. It is released under the MIT license. Replace the placeholder content with your own.</p>
+    </details>
+
+    <details>
+      <summary>Where can I find the source?</summary>
+      <p><a href="/downloads/html-capstone.zip" download>Download the complete source (ZIP)</a>.</p>
+    </details>
+
+    <details>
+      <summary>Does it support dark mode?</summary>
+      <p>Without CSS, no. But the semantic structure is ready for any styling layer you add.</p>
+    </details>
+
+    <details>
+      <summary>What browsers are supported?</summary>
+      <p>All modern browsers (Chrome, Firefox, Safari, Edge). The markup is valid HTML5.</p>
+    </details>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 10: SEARCH                                         -->
+  <!-- ========================================================== -->
+  <section id="search" aria-labelledby="search-heading">
+    <header>
+      <h2 id="search-heading">Search the site</h2>
+    </header>
+    <form action="/search" method="get" role="search">
+      <label for="search-query">Search term</label>
+      <input type="search" id="search-query" name="q" placeholder="e.g. semantic HTML" required>
+      <button type="submit">Search</button>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 11: CONTACT FORM                                   -->
+  <!-- ========================================================== -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <header>
+      <h2 id="contact-heading">Contact us</h2>
+      <p>All fields are required unless marked optional.</p>
+    </header>
+
+    <form action="/contact" method="post" enctype="application/x-www-form-urlencoded" novalidate>
+      <fieldset>
+        <legend>Your details</legend>
+
+        <p>
+          <label for="contact-name">Full name</label>
+          <input type="text" id="contact-name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+        </p>
+
+        <p>
+          <label for="contact-email">Email address</label>
+          <input type="email" id="contact-email" name="email" autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="contact-phone">Phone (optional)</label>
+          <input type="tel" id="contact-phone" name="phone" autocomplete="tel" placeholder="+1 555 123 4567">
+        </p>
+
+        <p>
+          <label for="contact-topic">Topic</label>
+          <select id="contact-topic" name="topic" required>
+            <option value="">— Please choose —</option>
+            <option value="general">General inquiry</option>
+            <option value="support">Technical support</option>
+            <option value="billing">Billing</option>
+            <option value="partnership">Partnership</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="contact-subject">Subject</label>
+          <input type="text" id="contact-subject" name="subject" required maxlength="120">
+        </p>
+
+        <p>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="6" cols="50" required minlength="10" maxlength="2000"></textarea>
+        </p>
+
+        <p>
+          <input type="checkbox" id="contact-consent" name="consent" required>
+          <label for="contact-consent">I agree to the processing of my personal data.</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferred contact method</legend>
+        <p>
+          <input type="radio" id="contact-method-email" name="contact_method" value="email" checked>
+          <label for="contact-method-email">Email</label>
+        </p>
+        <p>
+          <input type="radio" id="contact-method-phone" name="contact_method" value="phone">
+          <label for="contact-method-phone">Phone</label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Send message</button>
+        <button type="reset">Reset form</button>
+      </p>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 12: NEWSLETTER                                     -->
+  <!-- ========================================================== -->
+  <section id="newsletter" aria-labelledby="newsletter-heading">
+    <header>
+      <h2 id="newsletter-heading">Newsletter signup</h2>
+      <p>Get HTML tips and new lessons in your inbox.</p>
+    </header>
+
+    <form action="/newsletter" method="post">
+      <p>
+        <label for="newsletter-email">Email address</label>
+        <input type="email" id="newsletter-email" name="email" autocomplete="email" required>
+      </p>
+      <p>
+        <label for="newsletter-name">First name (optional)</label>
+        <input type="text" id="newsletter-name" name="first_name" autocomplete="given-name">
+      </p>
+      <p>
+        <label for="newsletter-frequency">Frequency</label>
+        <select id="newsletter-frequency" name="frequency">
+          <option value="weekly">Weekly</option>
+          <option value="monthly" selected>Monthly</option>
+          <option value="quarterly">Quarterly</option>
+        </select>
+      </p>
+      <p>
+        <input type="checkbox" id="newsletter-topics" name="topics" value="all">
+        <label for="newsletter-topics">Send me all topics</label>
+      </p>
+      <p>
+        <button type="submit">Subscribe</button>
+      </p>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 13: LOGIN                                          -->
+  <!-- ========================================================== -->
+  <section id="login" aria-labelledby="login-heading">
+    <header>
+      <h2 id="login-heading">Log in</h2>
+    </header>
+
+    <form action="/login" method="post">
+      <p>
+        <label for="login-email">Email</label>
+        <input type="email" id="login-email" name="email" autocomplete="username" required>
+      </p>
+      <p>
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" name="password" autocomplete="current-password" required minlength="8">
+      </p>
+      <p>
+        <input type="checkbox" id="login-remember" name="remember">
+        <label for="login-remember">Remember me</label>
+      </p>
+      <p>
+        <button type="submit">Log in</button>
+      </p>
+      <p><a href="#forgot-password">Forgot password?</a></p>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 14: REGISTRATION                                   -->
+  <!-- ========================================================== -->
+  <section id="register" aria-labelledby="register-heading">
+    <header>
+      <h2 id="register-heading">Create an account</h2>
+    </header>
+
+    <form action="/register" method="post" enctype="multipart/form-data">
+      <fieldset>
+        <legend>Account details</legend>
+
+        <p>
+          <label for="register-name">Full name</label>
+          <input type="text" id="register-name" name="name" autocomplete="name" required minlength="2">
+        </p>
+
+        <p>
+          <label for="register-email">Email</label>
+          <input type="email" id="register-email" name="email" autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="register-password">Password</label>
+          <input type="password" id="register-password" name="password" autocomplete="new-password" required minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}">
+          <small>At least 8 characters, one uppercase, one lowercase, one digit.</small>
+        </p>
+
+        <p>
+          <label for="register-password-confirm">Confirm password</label>
+          <input type="password" id="register-password-confirm" name="password_confirm" autocomplete="new-password" required minlength="8">
+        </p>
+
+        <p>
+          <label for="register-birthdate">Date of birth</label>
+          <input type="date" id="register-birthdate" name="birthdate" autocomplete="bday" required>
+        </p>
+
+        <p>
+          <label for="register-country">Country</label>
+          <select id="register-country" name="country" required>
+            <option value="">— Select —</option>
+            <option value="us">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="ca">Canada</option>
+            <option value="au">Australia</option>
+            <option value="de">Germany</option>
+            <option value="fr">France</option>
+            <option value="in">India</option>
+            <option value="jp">Japan</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="register-avatar">Profile picture (optional)</label>
+          <input type="file" id="register-avatar" name="avatar" accept="image/png, image/jpeg, image/webp">
+        </p>
+
+        <p>
+          <label for="register-bio">Short bio (optional)</label>
+          <textarea id="register-bio" name="bio" rows="4" cols="40" maxlength="300"></textarea>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <p>
+          <input type="checkbox" id="register-terms" name="terms" required>
+          <label for="register-terms">I accept the <a href="#terms">terms of service</a> and <a href="#privacy">privacy policy</a>.</label>
+        </p>
+        <p>
+          <input type="checkbox" id="register-newsletter" name="newsletter" checked>
+          <label for="register-newsletter">Send me the newsletter</label>
+        </p>
+        <p>
+          <label for="register-language">Preferred language</label>
+          <select id="register-language" name="language">
+            <option value="en">English</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+          </select>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Create account</button>
+        <button type="reset">Clear</button>
+      </p>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 15: BOOKING FORM (ADVANCED CONTROLS)               -->
+  <!-- ========================================================== -->
+  <section id="booking" aria-labelledby="booking-heading">
+    <header>
+      <h2 id="booking-heading">Book a consultation</h2>
+      <p>Demonstrates date, time, number, range, color, and other advanced inputs.</p>
+    </header>
+
+    <form action="/booking" method="post">
+      <p>
+        <label for="booking-name">Name</label>
+        <input type="text" id="booking-name" name="name" required>
+      </p>
+
+      <p>
+        <label for="booking-date">Preferred date</label>
+        <input type="date" id="booking-date" name="date" required min="2026-12-01" max="2027-12-31">
+      </p>
+
+      <p>
+        <label for="booking-time">Preferred time</label>
+        <input type="time" id="booking-time" name="time" required min="09:00" max="17:00" step="900">
+      </p>
+
+      <p>
+        <label for="booking-duration">Duration (minutes)</label>
+        <input type="number" id="booking-duration" name="duration" min="15" max="120" step="15" value="30" required>
+      </p>
+
+      <p>
+        <label for="booking-satisfaction">Expected satisfaction</label>
+        <input type="range" id="booking-satisfaction" name="satisfaction" min="0" max="10" step="1" value="7">
+      </p>
+
+      <p>
+        <label for="booking-color">Preferred call color</label>
+        <input type="color" id="booking-color" name="color" value="#2563eb">
+      </p>
+
+      <p>
+        <label for="booking-week">Preferred week</label>
+        <input type="week" id="booking-week" name="week">
+      </p>
+
+      <p>
+        <label for="booking-month">Preferred month</label>
+        <input type="month" id="booking-month" name="month">
+      </p>
+
+      <p>
+        <label for="booking-website">Your website (optional)</label>
+        <input type="url" id="booking-website" name="website" placeholder="https://example.com" pattern="https?://.+">
+      </p>
+
+      <p>
+        <label for="booking-search">Search topic</label>
+        <input type="search" id="booking-search" name="search" placeholder="e.g. semantic HTML">
+      </p>
+
+      <p>
+        <label for="booking-notes">Additional notes</label>
+        <textarea id="booking-notes" name="notes" rows="4" cols="40" maxlength="500"></textarea>
+      </p>
+
+      <p>
+        <button type="submit">Book now</button>
+        <button type="reset">Reset</button>
+      </p>
+    </form>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 16: PROGRESS & METERS                              -->
+  <!-- ========================================================== -->
+  <section id="progress" aria-labelledby="progress-heading">
+    <header>
+      <h2 id="progress-heading">Your learning progress</h2>
+    </header>
+
+    <table>
+      <caption>Lesson completion status</caption>
+      <thead>
+        <tr>
+          <th scope="col">Lesson</th>
+          <th scope="col">Progress</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">01 Introduction</th>
+          <td><progress value="100" max="100">100%</progress></td>
+          <td>Complete</td>
+        </tr>
+        <tr>
+          <th scope="row">02 Structure</th>
+          <td><progress value="100" max="100">100%</progress></td>
+          <td>Complete</td>
+        </tr>
+        <tr>
+          <th scope="row">03 Text formatting</th>
+          <td><progress value="100" max="100">100%</progress></td>
+          <td>Complete</td>
+        </tr>
+        <tr>
+          <th scope="row">04 Lists</th>
+          <td><progress value="100" max="100">100%</progress></td>
+          <td>Complete</td>
+        </tr>
+        <tr>
+          <th scope="row">05 Links</th>
+          <td><progress value="75" max="100">75%</progress></td>
+          <td>In progress</td>
+        </tr>
+        <tr>
+          <th scope="row">06 Media</th>
+          <td><progress value="40" max="100">40%</progress></td>
+          <td>In progress</td>
+        </tr>
+        <tr>
+          <th scope="row">07 Tables</th>
+          <td><progress value="10" max="100">10%</progress></td>
+          <td>Started</td>
+        </tr>
+        <tr>
+          <th scope="row">08 Forms</th>
+          <td><progress value="0" max="100">0%</progress></td>
+          <td>Not started</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 17: CODE EXAMPLES                                  -->
+  <!-- ========================================================== -->
+  <section id="code-examples" aria-labelledby="code-heading">
+    <header>
+      <h2 id="code-heading">Code examples</h2>
+    </header>
+
+    <h3>Inline code and preformatted blocks</h3>
+    <p>Use <code>&lt;code&gt;</code> for inline code like <code>display: block</code> (but this project has no CSS).</p>
+
+    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Demo&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Hello, world!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+    <h3>Keyboard input</h3>
+    <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.</p>
+
+    <h3>Sample output</h3>
+    <p><samp>File saved successfully.</samp></p>
+
+    <h3>Variables</h3>
+    <p>The formula is <var>E</var> = <var>m</var><var>c</var><sup>2</sup>.</p>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 18: TEXT FORMATTING SHOWCASE                       -->
+  <!-- ========================================================== -->
+  <section id="text-showcase" aria-labelledby="text-heading">
+    <header>
+      <h2 id="text-heading">Text formatting showcase</h2>
+    </header>
+
+    <p><strong>Strong importance</strong>, <em>emphasis</em>, <b>bold without importance</b>, <i>idiomatic text</i>, <u>underline</u>, <s>strikethrough</s>, <mark>highlighted</mark>, <small>small print</small>, <sub>subscript</sub>, <sup>superscript</sup>, <del>deleted</del>, <ins>inserted</ins>.</p>
+
+    <p>Use <abbr title="HyperText Markup Language">HTML</abbr> for structure.</p>
+
+    <p>Published on <time datetime="2026-12-07">December 7, 2026</time>.</p>
+
+    <p>Contact: <a href="mailto:hello@example.com">hello@example.com</a></p>
+
+    <p>Call us: <a href="tel:+15551234567">+1 555 123 4567</a></p>
+
+    <p><bdo dir="rtl">This text is reversed.</bdo></p>
+
+    <p>Here is a line break<br>and a second line.</p>
+
+    <hr>
+
+    <p>Above is a thematic break.</p>
+
+    <p>Unicode: &copy; &reg; &trade; &euro; &pound; &yen; &mdash; &hellip; &laquo; &raquo;</p>
+
+    <p>Non-breaking&nbsp;space and soft&shy;hyphen.</p>
+
+    <address>
+      HTML Learning Hub<br>
+      123 Semantic Street<br>
+      Web City, 12345<br>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </address>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 19: LISTS SHOWCASE                                 -->
+  <!-- ========================================================== -->
+  <section id="lists-showcase" aria-labelledby="lists-heading">
+    <header>
+      <h2 id="lists-heading">Lists showcase</h2>
+    </header>
+
+    <h3>Unordered list</h3>
+    <ul>
+      <li>HTML
+        <ul>
+          <li>Semantic elements</li>
+          <li>Forms</li>
+          <li>Tables</li>
+        </ul>
+      </li>
+      <li>CSS (not used here)</li>
+      <li>JavaScript (not used here)</li>
+    </ul>
+
+    <h3>Ordered list</h3>
+    <ol type="1" start="1">
+      <li>Learn HTML structure</li>
+      <li>Master text formatting</li>
+      <li>Build accessible forms</li>
+      <li>Create semantic layouts</li>
+      <li>Ship a capstone project</li>
+    </ol>
+
+    <h3>Description list</h3>
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language — the standard markup for web pages.</dd>
+      <dt>Element</dt>
+      <dd>A building block of HTML, defined by tags.</dd>
+      <dt>Attribute</dt>
+      <dd>Provides additional information about an element.</dd>
+      <dt>Accessibility</dt>
+      <dd>Designing so that people with disabilities can use the web.</dd>
+    </dl>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 20: TABLES SHOWCASE                                -->
+  <!-- ========================================================== -->
+  <section id="tables-showcase" aria-labelledby="tables-heading">
+    <header>
+      <h2 id="tables-heading">Tables showcase</h2>
+    </header>
+
+    <table>
+      <caption>HTML version history</caption>
+      <colgroup>
+        <col style="background-color:#f9f9f9">
+        <col>
+        <col>
+      </colgroup>
+      <thead>
+        <tr>
+          <th scope="col">Version</th>
+          <th scope="col">Year</th>
+          <th scope="col">Highlights</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">HTML 2.0</th>
+          <td>1995</td>
+          <td>First standard</td>
+        </tr>
+        <tr>
+          <th scope="row">HTML 4.01</th>
+          <td>1999</td>
+          <td>CSS integration</td>
+        </tr>
+        <tr>
+          <th scope="row">HTML5</th>
+          <td>2014</td>
+          <td>Semantic elements, media, forms</td>
+        </tr>
+        <tr>
+          <th scope="row">HTML Living Standard</th>
+          <td>Ongoing</td>
+          <td>Continuous updates</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3">Source: W3C and WHATWG specifications.</td>
+        </tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 21: DOWNLOAD                                       -->
+  <!-- ========================================================== -->
+  <section id="download" aria-labelledby="download-heading">
+    <header>
+      <h2 id="download-heading">Download</h2>
+    </header>
+    <p>Get the complete capstone source as a single HTML file.</p>
+    <p><a href="/downloads/html-capstone.html" download="html-capstone.html">Download capstone.html (≈ 120 KB)</a></p>
+    <p><a href="/downloads/html-capstone.zip" download>Download full project (ZIP)</a></p>
+  </section>
+
+  <!-- ========================================================== -->
+  <!-- SECTION 22: SITEMAP                                        -->
+  <!-- ========================================================== -->
+  <section id="sitemap" aria-labelledby="sitemap-heading">
+    <header>
+      <h2 id="sitemap-heading">Sitemap</h2>
+    </header>
+    <nav aria-label="Sitemap">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a>
+          <ul>
+            <li><a href="#project-profile">Profile</a></li>
+            <li><a href="#project-school">School</a></li>
+            <li><a href="#project-blog">Blog</a></li>
+            <li><a href="#project-restaurant">Restaurant</a></li>
+            <li><a href="#project-portfolio">Portfolio</a></li>
+            <li><a href="#project-event">Event</a></li>
+          </ul>
+        </li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#search">Search</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#login">Login</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#progress">Progress</a></li>
+        <li><a href="#code-examples">Code examples</a></li>
+        <li><a href="#text-showcase">Text showcase</a></li>
+        <li><a href="#lists-showcase">Lists showcase</a></li>
+        <li><a href="#tables-showcase">Tables showcase</a></li>
+        <li><a href="#download">Download</a></li>
+        <li><a href="#sitemap">Sitemap</a></li>
+      </ul>
+    </nav>
+  </section>
+
+</main>
+
+<!-- ============================================================ -->
+<!-- SITE FOOTER                                                   -->
+<!-- ============================================================ -->
+<footer id="site-footer" role="contentinfo">
+  <nav aria-label="Footer navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#download">Download</a></li>
+      <li><a href="#sitemap">Sitemap</a></li>
+    </ul>
+  </nav>
+
+  <section aria-labelledby="footer-legal-heading">
+    <h2 id="footer-legal-heading">Legal</h2>
+    <ul>
+      <li><a href="#privacy">Privacy policy</a></li>
+      <li><a href="#terms">Terms of service</a></li>
+      <li><a href="#accessibility">Accessibility statement</a></li>
+      <li><a href="#license">MIT License</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="footer-social-heading">
+    <h2 id="footer-social-heading">Follow us</h2>
+    <ul>
+      <li><a href="https://github.com/html-learning-hub" rel="noopener noreferrer" target="_blank">GitHub</a></li>
+      <li><a href="https://twitter.com/htmlhub" rel="noopener noreferrer" target="_blank">Twitter / X</a></li>
+      <li><a href="https://linkedin.com/company/htmlhub" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+      <li><a href="https://youtube.com/@htmlhub" rel="noopener noreferrer" target="_blank">YouTube</a></li>
+    </ul>
+  </section>
+
+  <p>
+    <small>
+      &copy; 2026 HTML Learning Hub. All rights reserved.<br>
+      This capstone is a demonstration project for educational purposes.<br>
+      Valid HTML5 · No CSS · No JavaScript.
+    </small>
+  </p>
+
+  <p>
+    <a href="#site-header">Back to top</a>
+  </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workshop registration</title>
+</head>
+<body>
+  <main>
+    <h1>Register for a workshop</h1>
+    <p>Fields marked required must be completed.</p>
+    <form action="/registration" method="post">
+      <label for="full-name">Full name (required)</label>
+      <input id="full-name" name="name" autocomplete="name" required>
+      <label for="email">Email address (required)</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <fieldset><legend>Choose a session</legend>
+        <label><input type="radio" name="session" value="morning" required> Morning</label>
+        <label><input type="radio" name="session" value="afternoon"> Afternoon</label>
+      </fieldset>
+      <label for="access">Access requests (optional)</label>
+      <textarea id="access" name="access-needs"></textarea>
+      <label><input type="checkbox" name="consent" required> I agree to the event terms.</label>
+      <button type="submit">Submit registration</button>
+    </form>
+  </main>
+</body>
+</html>
